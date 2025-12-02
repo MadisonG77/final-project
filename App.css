@@ -1,0 +1,220 @@
+.trivia-container {
+padding: 20px;
+background: #f3f3f3;
+min-height: 100vh;
+font-family: Arial, sans-serif;
+}
+
+
+h1 {
+text-align: center;
+margin-bottom: 20px;
+font-family:cursive
+}
+
+.title-block {
+  background: #ffffff85;
+  padding: 20px 90px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+
+.trivia-list {
+display: flex;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 15px;
+align-items: center;
+}
+
+.heart-emoji {
+  position: absolute;
+  font-size: 24px;
+  animation: float 3s infinite ease-in-out alternate;
+  opacity: 0.9;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-12px); }
+}
+
+.trivia-card {
+background: white;
+border: 1px solid #ddd;
+padding: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 4px 
+}
+.question {
+font-weight: bold;
+margin-bottom: 8px;
+}
+
+
+.answer {
+color: #1a191c;
+}
+
+.start-card {
+background: rgb(234, 127, 184);
+border: 1px solid #9b295a;
+padding: 18px;
+border-radius: 8px;
+margin-bottom: 20px;
+text-align: center;
+}
+
+
+.start-title {
+font-size: 30px;
+font-weight: bold;
+margin-bottom: 5px;
+}
+
+
+.start-text {
+margin-bottom: 10px;
+}
+
+
+.next-arrow {
+font-size: 30px;
+text-decoration: none;
+color: #f4f1eb;
+background: rgb(108, 16, 51);
+}
+
+
+.next-arrow:hover {
+color: #faf8f5;
+background: rgb(108, 16, 51);
+}
+
+body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;  
+  align-items: center;       
+  background-color: #f6cfe9;
+  
+}
+
+
+.app-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+
+.title {
+  margin-top:20px;
+  font-size: 4rem;
+  margin-bottom: 70px;
+}
+
+
+
+
+.start-card {
+  background: rgb(234, 127, 184);
+  width: 400px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.next-arrow {
+  margin-top: 10px;
+  font-size: 2rem;
+}
+
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   justify-content: center;
+}
+
+
+.flip-card {
+  width: 280px;
+  height: 200px;
+  perspective: 1000px; 
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+
+.flip-card-back {
+  width: 150%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  background:  rgb(234, 127, 184);
+  border-radius: 12px;
+  box-shadow: 0 0 10px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.flip-card-front{
+  width: 150%;
+  height: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  background: rgb(234, 127, 184);
+  border-radius: 12px;
+  box-shadow: 0 0 10px black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.flip-card {
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+
+.next-button {
+  padding: 10px 20px;
+  margin-top:80px;
+  border: none;
+  background: rgb(108, 16, 51);
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.flip-hint {
+  font-size: 0.8rem;
+  margin-top: 10px;
+  color: rgb(60, 60, 60);
+}
+
+
+
+
+
